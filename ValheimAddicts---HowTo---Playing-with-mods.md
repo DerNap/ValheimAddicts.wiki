@@ -29,6 +29,7 @@ When you run the installer you will be asked if you want to install it only for 
 all users on your PC. The option to install it for all users is only available if you run
 the installer with administrator rights. But it is perfectly fine to install it only for 
 you.
+
 ![Installer1](Installer1.png)
 
 After that you will be promted to where to install the mod-manager. Installing it only
@@ -46,15 +47,17 @@ When you start r2modman for the first time we recommend to stick the application
 taskbar as quick shortcut for the future. You do that by right-clicking the icon of r2modman
 on your taskbar and select "Pin to taskbar".<br>
 ![Taskbar1](taskbar1.png)
+
 By this the icon of the application will stay on the taskbar even if you close the 
 application. Clicking on that icon will then restart the mod-manager. Creating a desktop
 shortcut or a start-menu entry is also fine.
 
-When you launch r2modman it usually presents itselft with the game selection screen.
+When you launch r2modman it usually presents itselft with the game selection screen.<br>
 ![R2modman1](./r2modman1.png)
 
-Now sroll down and find the Valheim picture.
+Now sroll down and find the Valheim picture.<br>
 ![R2modman2](r2modman2.png)
+
 You can mark this game as favorite (by clicking the star symbol). By this within the game 
 selection screen the game will be placed in front of all other games.<br>
 Beside that you can also set this game as "default", so whenever you start r2modman in the
@@ -64,21 +67,23 @@ selection.
 When you select the game you have to tell r2modman if you are using the Steam or the XBox
 version of the game. 
 
-After choosing the game you end up in the Profile selection screen.
+After choosing the game you end up in the Profile selection screen.<br>
 ![R2modman3](r2modman3.png)
+
 A profile is a collection of mods you want to use separately. If you are playing on 
 different servers it is a good idea to have one profile for each server, since usually 
 servers come with different mod requirements.<br>
 I would recommend to leave the "Default" profile clean of Mods, so you are able to easily 
 switch back to a vanilla, unmodded version of the game if needed.
 
-From this point on you usally create a new profile ...
-![R2modman4](r2modman4.png)
-... and select it.
-![R2modman4](r2modman5.png)
+From this point on you usally create a new profile ...<br>
+![R2modman4](r2modman4.png)<br>
+... and select it.<br>
+![R2modman4](r2modman5.png)<br>
 
-Finally the main page of the application shows up.
+Finally the main page of the application shows up.<br>
 ![R2modman6](r2modman6.png)
+
 On the menu on the left you now have the option to...
 - start the game modded
 - start the game vanilla (unmodded)
